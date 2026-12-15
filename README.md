@@ -19,7 +19,7 @@ iPhone アプリ「Sodato 観葉植物の水やり記録」（ホーム画面の
 ## 素材
 
 `images/` のスクリーンショットは、アプリ側リポジトリ `plant-care-log` の
-`docs/appstore/screenshots/v4.0/iphone-6.3-1206x2622/`（ver-4.0 の掲載スクショ・上部にキャプション1行入り）を
+`docs/appstore/screenshots/v4.0/source/screens/`（ver-4.0 の素の撮影画像・キャプションなし。掲載スクショはインパクト版の合成なので使わない）を
 長辺640pxへ縮小したもの（`sips -Z 640`）。
 差し替える場合は元の 1206×2622 から作り直すこと。`appicon.png` は
 `PlantCareLog/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png` の縮小。
@@ -51,5 +51,5 @@ iPhone アプリ「Sodato 観葉植物の水やり記録」（ホーム画面の
 月別間隔のグラフ（インラインSVG）の数値は **`normal`（標準的）カテゴリの実値**（12/12/7/7/7/5/5/5/7/7/7/12 日）。
 換算表の正本は `plant-care-log/docs/reference/watering-category-table.md`。アプリ側で表を変えたらここも直す。
 
-⚠️ `shot-04`（月別間隔の編集画面）に写っている 7/7/4/4/4/3/3/3/4/4/4/7（キャプション「夏は3日、冬は7日」）は **`moist`（湿り気を好む）** の値で、
+⚠️ `shot-04`（月別間隔の編集画面）に写っている 7/7/4/4/4/3/3/3/4/4/4/7（夏は3日、冬は7日）は **`moist`（湿り気を好む）** の値で、
 グラフの `normal` とは別カテゴリ。同じ数字だと思って揃えないこと。
