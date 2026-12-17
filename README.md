@@ -19,14 +19,14 @@ iPhone アプリ「Sodato 観葉植物の水やり記録」（ホーム画面の
 ## 素材
 
 `images/` のスクリーンショットは、アプリ側リポジトリ `plant-care-log` の
-`docs/appstore/screenshots/v4.0/source/screens/`（ver-4.0 の素の撮影画像・キャプションなし。掲載スクショはインパクト版の合成なので使わない）を
+`docs/appstore/screenshots/v4.1/source/screens/`（`03_home-list.png`）と `docs/appstore/screenshots/v4.0/source/screens/`（それ以外。4.1 は一覧の画面だけ撮り直したため）の素の撮影画像（キャプションなし。掲載スクショはインパクト版の合成なので使わない）を
 長辺640pxへ縮小したもの（`sips -Z 640`）。
 差し替える場合は元の 1206×2622 から作り直すこと。`appicon.png` は
 `PlantCareLog/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png` の縮小。
 
 | ファイル | 元 |
 | :--- | :--- |
-| `shot-01.png` | `03_home-list.png`（一覧・リスト表示） |
+| `shot-01.png` | v4.1 の `03_home-list.png`（一覧・リスト表示） |
 | `shot-02.png` | `04_care-picker.png` |
 | `shot-03.png` | `05_care-timeline-all.png`（タイムラインのお世話の記録側） |
 | `shot-04.png` | `07_monthly-intervals.png` |
