@@ -2,7 +2,7 @@
 
 iPhone アプリ「Sodato 観葉植物の水やり記録」（ホーム画面の表示名は Sodato、内部名 PlantCareLog）の製品紹介ページ。GitHub Pages（main）で公開している。
 
-- 内容の版: **ver-5.0（ストア 5.0・2026-12-20 公開）**
+- 内容の版: **ver-5.1（ストア 5.1・2026-12-23 公開）**
 - 文言の正本: **この LP 自身**。ASC の説明文（`plant-care-log/docs/appstore/asc-paste/`）と揃えなくてよい（2026-10-04 CEO 決裁）。機能の事実関係はアプリ側を参照し、下の「書いてはいけない」は引き続き守る
 
 - 公開URL: https://shoheicraftdev-design.github.io/sodato-lp/
@@ -33,7 +33,7 @@ iPhone アプリ「Sodato 観葉植物の水やり記録」（ホーム画面の
 | `shot-05.png` | `09_settings-notification.png` |
 | `shot-06.png` | `07_care-timeline-photos.png`（タイムラインの写真側。「写真で、成長を振り返る」カード） |
 | `shot-07.png` | `02_plant-detail.png`（植物の詳細画面） |
-| `shot-08.png` | `01_home-dashboard.png`（ホーム） |
+| `shot-08.png` | v5.1 の `01_home-dashboard.png`（ホーム） |
 | `hero.jpg` | ファーストビューの背景写真（商用フリー素材・CEO 提供 2026-10-04） |
 
 レイアウトは 2026-10-04 にリデザイン（Design キャンバス https://claude.ai/artifact/8GHiPuySZCkCPpq6YNRbhN で作成→静的HTMLに書き出し）。
